@@ -32,7 +32,7 @@ public actual class RegexToken private constructor(
 
     public actual constructor(
         name: String?,
-        @Language("RegExp", "", "") patternString: String,
+        patternString: String,
         ignored: Boolean
     ) : this(
         name,

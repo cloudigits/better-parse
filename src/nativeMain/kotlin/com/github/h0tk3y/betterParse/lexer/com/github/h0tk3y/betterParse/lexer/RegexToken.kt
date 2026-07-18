@@ -15,7 +15,7 @@ public actual class RegexToken : Token {
             ("$inputStartPrefix(?:$patternString)").toRegex(options)
         }
 
-    public actual constructor(name: String?, @Language("RegExp", "", "") patternString: String, ignored: Boolean)
+    public actual constructor(name: String?, patternString: String, ignored: Boolean)
             : super(name, ignored) {
         pattern = patternString
         regex = prependPatternWithInputStart(patternString, emptySet())
