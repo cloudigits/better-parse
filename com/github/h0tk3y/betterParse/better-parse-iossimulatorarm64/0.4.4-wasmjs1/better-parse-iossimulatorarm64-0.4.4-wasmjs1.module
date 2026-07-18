@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../better-parse/0.4.4-wasmjs1/better-parse-0.4.4-wasmjs1.module",
+    "group": "com.github.h0tk3y.betterParse",
+    "module": "better-parse",
+    "version": "0.4.4-wasmjs1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-iosSimulatorArm64Main-0.4.4-wasmjs1.klib",
+          "url": "better-parse-iossimulatorarm64-0.4.4-wasmjs1.klib",
+          "size": 175789,
+          "sha512": "da327b6cb3729dd814be6ecdc5697326e4c4e95930faa1640c96e778fc82cd49f9c17bac9ff743812780ecdc107155be2559aba9111f98abdae353ad839f145d",
+          "sha256": "ad2e0d09823db0a76fc6dbe9bf3cc4b941941fb2f39a5a36dec21f4bff03e930",
+          "sha1": "7869cac03618149207c4b35af0f36881995d3e75",
+          "md5": "6b6ffa609bdeaf3362b5df4eb17fbef3"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "better-parse-iossimulatorarm64-0.4.4-wasmjs1-sources.jar",
+          "url": "better-parse-iossimulatorarm64-0.4.4-wasmjs1-sources.jar",
+          "size": 25579,
+          "sha512": "71fa20b1acbaf1c19110d872a009d8fb227121122425831c97c4d9a452c388ae954cc8bb8f393368c16896473e5b323f9920392e1237c948fb2073e7bf4443e4",
+          "sha256": "dbd683ea0bcdd1cf01b5ca77c403c41cf0a55a0f459ba31d3f9ae11d9891b82d",
+          "sha1": "687d08605620f8ba11212cdb5637e1b07ea0935c",
+          "md5": "a27b44c41980073e1a7d16e34ca33c44"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-iossimulatorarm64-0.4.4-wasmjs1-metadata.jar",
+          "url": "better-parse-iossimulatorarm64-0.4.4-wasmjs1-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

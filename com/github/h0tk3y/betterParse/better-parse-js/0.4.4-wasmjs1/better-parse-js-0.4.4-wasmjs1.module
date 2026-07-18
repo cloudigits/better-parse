@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../better-parse/0.4.4-wasmjs1/better-parse-0.4.4-wasmjs1.module",
+    "group": "com.github.h0tk3y.betterParse",
+    "module": "better-parse",
+    "version": "0.4.4-wasmjs1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-js-0.4.4-wasmjs1.klib",
+          "url": "better-parse-js-0.4.4-wasmjs1.klib",
+          "size": 170736,
+          "sha512": "31e9500f51dcaddbf1d5545910b5612ba0661af9c7981247efff1c098c56c5241387c6de2efe401a61c049f00f00c113f46a2172dadf00a7b6097ce05653ab20",
+          "sha256": "5c103807be078e33a8450fc682a8df2db45671b0ef6542646f2662c275c22db6",
+          "sha1": "edd559aeb28846b62d934d9f6f071446dfcf9e52",
+          "md5": "c7c0b2d798e78b137ef5a9bcac7d4755"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-js-0.4.4-wasmjs1.klib",
+          "url": "better-parse-js-0.4.4-wasmjs1.klib",
+          "size": 170736,
+          "sha512": "31e9500f51dcaddbf1d5545910b5612ba0661af9c7981247efff1c098c56c5241387c6de2efe401a61c049f00f00c113f46a2172dadf00a7b6097ce05653ab20",
+          "sha256": "5c103807be078e33a8450fc682a8df2db45671b0ef6542646f2662c275c22db6",
+          "sha1": "edd559aeb28846b62d934d9f6f071446dfcf9e52",
+          "md5": "c7c0b2d798e78b137ef5a9bcac7d4755"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "better-parse-js-0.4.4-wasmjs1-sources.jar",
+          "url": "better-parse-js-0.4.4-wasmjs1-sources.jar",
+          "size": 24470,
+          "sha512": "40834dddc8e3838e5ec4b5fc7364f7e480b8af89124efa224f6b8c82d301e65e2d605311a33c7374e195903f2cd3fa2de9bbf0a6d5ac3c7529b40adcc0b0d7f1",
+          "sha256": "a59b08e484d53296d10a9d3418c612d11754e712b62365a24cb96d3268573021",
+          "sha1": "3039002029e5e4dc47e9e783f49ba6c159d8c6ff",
+          "md5": "23ed284535e5705723bebe421329c585"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../better-parse/0.4.4-wasmjs1/better-parse-0.4.4-wasmjs1.module",
+    "group": "com.github.h0tk3y.betterParse",
+    "module": "better-parse",
+    "version": "0.4.4-wasmjs1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-linuxArm64Main-0.4.4-wasmjs1.klib",
+          "url": "better-parse-linuxarm64-0.4.4-wasmjs1.klib",
+          "size": 175737,
+          "sha512": "aed4b76fd619942da3de35d17a659be5e9238bc57d132af3b23fe94d0e180bbe0560c04f11dd9e87b5adadb2c9107f484acf3c51949780c0919d2022848f97d6",
+          "sha256": "957b874c01cd60cdb67417e5ed65a794d242674c7580034703cd3adcb16a160e",
+          "sha1": "1729e38d13c603f63eef29c59192dc6d10711116",
+          "md5": "f80a26b74e6c18c73ae23388d72a6ed5"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "better-parse-linuxarm64-0.4.4-wasmjs1-sources.jar",
+          "url": "better-parse-linuxarm64-0.4.4-wasmjs1-sources.jar",
+          "size": 25579,
+          "sha512": "71fa20b1acbaf1c19110d872a009d8fb227121122425831c97c4d9a452c388ae954cc8bb8f393368c16896473e5b323f9920392e1237c948fb2073e7bf4443e4",
+          "sha256": "dbd683ea0bcdd1cf01b5ca77c403c41cf0a55a0f459ba31d3f9ae11d9891b82d",
+          "sha1": "687d08605620f8ba11212cdb5637e1b07ea0935c",
+          "md5": "a27b44c41980073e1a7d16e34ca33c44"
+        }
+      ]
+    }
+  ]
+}

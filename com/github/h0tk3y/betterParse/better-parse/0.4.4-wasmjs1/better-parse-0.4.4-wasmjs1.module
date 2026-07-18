@@ -1,0 +1,971 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.h0tk3y.betterParse",
+    "module": "better-parse",
+    "version": "0.4.4-wasmjs1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-metadata-0.4.4-wasmjs1.jar",
+          "url": "better-parse-0.4.4-wasmjs1.jar",
+          "size": 25222,
+          "sha512": "878051ea7d8b7e2b54453871248ee34008bef68948e62c61fb013be7c999b6139d5eb5da259e99ed7a947513bb9873f8c03e8aca8c015d7ba4b6a02defb211c4",
+          "sha256": "12db97f0d10ca93b54cf14c1425b799ecc80c2d3e6e6a67cbbf7894d7d637be4",
+          "sha1": "cfa25354c8d0b8becb5794168f0632c452b15401",
+          "md5": "94d1c4b651e43bcd17f231d308bdb6e4"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "better-parse-kotlin-0.4.4-wasmjs1-sources.jar",
+          "url": "better-parse-0.4.4-wasmjs1-sources.jar",
+          "size": 25579,
+          "sha512": "2824e79fd57f3fe0c2ac1dd8a564a385b987911645ec8c564847ac2180d06e65cafec2c3885f06efecf83daed2d3061c90bdfc64c0034961315807af268ab95b",
+          "sha256": "2c9e742a1d8c73617b5596620c2629203204c28a95772bfbed938dcf3f7592a0",
+          "sha1": "c4eb9c19cb8e78766ab8daa5f473295f39e9952a",
+          "md5": "ac36586b8717e8e3495fe4861819040c"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iosarm64/0.4.4-wasmjs1/better-parse-iosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iosarm64/0.4.4-wasmjs1/better-parse-iosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iosarm64/0.4.4-wasmjs1/better-parse-iosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iossimulatorarm64/0.4.4-wasmjs1/better-parse-iossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iossimulatorarm64/0.4.4-wasmjs1/better-parse-iossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iossimulatorarm64/0.4.4-wasmjs1/better-parse-iossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iosx64/0.4.4-wasmjs1/better-parse-iosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iosx64/0.4.4-wasmjs1/better-parse-iosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-iosx64/0.4.4-wasmjs1/better-parse-iosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-iosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../better-parse-js/0.4.4-wasmjs1/better-parse-js-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-js",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../better-parse-js/0.4.4-wasmjs1/better-parse-js-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-js",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../better-parse-js/0.4.4-wasmjs1/better-parse-js-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-js",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../better-parse-jvm/0.4.4-wasmjs1/better-parse-jvm-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-jvm",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../better-parse-jvm/0.4.4-wasmjs1/better-parse-jvm-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-jvm",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../better-parse-jvm/0.4.4-wasmjs1/better-parse-jvm-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-jvm",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-linuxarm64/0.4.4-wasmjs1/better-parse-linuxarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-linuxarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-linuxarm64/0.4.4-wasmjs1/better-parse-linuxarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-linuxarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-linuxx64/0.4.4-wasmjs1/better-parse-linuxx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-linuxx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-linuxx64/0.4.4-wasmjs1/better-parse-linuxx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-linuxx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-macosarm64/0.4.4-wasmjs1/better-parse-macosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-macosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-macosarm64/0.4.4-wasmjs1/better-parse-macosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-macosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-macosarm64/0.4.4-wasmjs1/better-parse-macosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-macosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-macosx64/0.4.4-wasmjs1/better-parse-macosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-macosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "macosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-macosx64/0.4.4-wasmjs1/better-parse-macosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-macosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-macosx64/0.4.4-wasmjs1/better-parse-macosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-macosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-mingwx64/0.4.4-wasmjs1/better-parse-mingwx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-mingwx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-mingwx64/0.4.4-wasmjs1/better-parse-mingwx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-mingwx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvosarm64/0.4.4-wasmjs1/better-parse-tvosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvosarm64/0.4.4-wasmjs1/better-parse-tvosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvosarm64/0.4.4-wasmjs1/better-parse-tvosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvossimulatorarm64/0.4.4-wasmjs1/better-parse-tvossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvossimulatorarm64/0.4.4-wasmjs1/better-parse-tvossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvossimulatorarm64/0.4.4-wasmjs1/better-parse-tvossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvosx64/0.4.4-wasmjs1/better-parse-tvosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvosx64/0.4.4-wasmjs1/better-parse-tvosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "tvosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-tvosx64/0.4.4-wasmjs1/better-parse-tvosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-tvosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../better-parse-wasm-js/0.4.4-wasmjs1/better-parse-wasm-js-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-wasm-js",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../better-parse-wasm-js/0.4.4-wasmjs1/better-parse-wasm-js-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-wasm-js",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../better-parse-wasm-js/0.4.4-wasmjs1/better-parse-wasm-js-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-wasm-js",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosarm32/0.4.4-wasmjs1/better-parse-watchosarm32-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosarm32",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosArm32SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosarm32/0.4.4-wasmjs1/better-parse-watchosarm32-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosarm32",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosarm32/0.4.4-wasmjs1/better-parse-watchosarm32-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosarm32",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosarm64/0.4.4-wasmjs1/better-parse-watchosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosarm64/0.4.4-wasmjs1/better-parse-watchosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosarm64/0.4.4-wasmjs1/better-parse-watchosarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosdevicearm64/0.4.4-wasmjs1/better-parse-watchosdevicearm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosdevicearm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosdevicearm64/0.4.4-wasmjs1/better-parse-watchosdevicearm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosdevicearm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosdevicearm64/0.4.4-wasmjs1/better-parse-watchosdevicearm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosdevicearm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchossimulatorarm64/0.4.4-wasmjs1/better-parse-watchossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchossimulatorarm64/0.4.4-wasmjs1/better-parse-watchossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchossimulatorarm64/0.4.4-wasmjs1/better-parse-watchossimulatorarm64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchossimulatorarm64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosx64/0.4.4-wasmjs1/better-parse-watchosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosx64/0.4.4-wasmjs1/better-parse-watchosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    },
+    {
+      "name": "watchosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../better-parse-watchosx64/0.4.4-wasmjs1/better-parse-watchosx64-0.4.4-wasmjs1.module",
+        "group": "com.github.h0tk3y.betterParse",
+        "module": "better-parse-watchosx64",
+        "version": "0.4.4-wasmjs1"
+      }
+    }
+  ]
+}

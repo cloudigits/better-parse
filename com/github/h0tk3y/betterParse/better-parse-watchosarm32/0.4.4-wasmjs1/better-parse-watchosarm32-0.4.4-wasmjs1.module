@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../better-parse/0.4.4-wasmjs1/better-parse-0.4.4-wasmjs1.module",
+    "group": "com.github.h0tk3y.betterParse",
+    "module": "better-parse",
+    "version": "0.4.4-wasmjs1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-watchosArm32Main-0.4.4-wasmjs1.klib",
+          "url": "better-parse-watchosarm32-0.4.4-wasmjs1.klib",
+          "size": 175750,
+          "sha512": "b147008cf3eac5dbe320a024eb3b1c7038858d496f62ab7b21bafb9d673912aad2aca06de5c440445f0588125d25b6f3109d88d591c577657dcc491cc4a87565",
+          "sha256": "8b24db3de3b1ab145d6ff3bfdb41e1385c3992f28bbc847e1d2b6e4150a7390d",
+          "sha1": "4ae2e3a5d9faeba195f79579cfb948442793c7b8",
+          "md5": "737341cb47b4fa7917842b0941e1d234"
+        }
+      ]
+    },
+    {
+      "name": "watchosArm32SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "better-parse-watchosarm32-0.4.4-wasmjs1-sources.jar",
+          "url": "better-parse-watchosarm32-0.4.4-wasmjs1-sources.jar",
+          "size": 25579,
+          "sha512": "71fa20b1acbaf1c19110d872a009d8fb227121122425831c97c4d9a452c388ae954cc8bb8f393368c16896473e5b323f9920392e1237c948fb2073e7bf4443e4",
+          "sha256": "dbd683ea0bcdd1cf01b5ca77c403c41cf0a55a0f459ba31d3f9ae11d9891b82d",
+          "sha1": "687d08605620f8ba11212cdb5637e1b07ea0935c",
+          "md5": "a27b44c41980073e1a7d16e34ca33c44"
+        }
+      ]
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-watchosarm32-0.4.4-wasmjs1-metadata.jar",
+          "url": "better-parse-watchosarm32-0.4.4-wasmjs1-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

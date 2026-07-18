@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../better-parse/0.4.4-wasmjs1/better-parse-0.4.4-wasmjs1.module",
+    "group": "com.github.h0tk3y.betterParse",
+    "module": "better-parse",
+    "version": "0.4.4-wasmjs1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-jvm-0.4.4-wasmjs1.jar",
+          "url": "better-parse-jvm-0.4.4-wasmjs1.jar",
+          "size": 200933,
+          "sha512": "5db791f36fe3c128f96df0720a7375c64c3e6912c95c1637f821edd2e45ede260c5a110c0a0a54142396368fb6a3cd6a77a8dbfd07e55ec833da7b2bcf354ac2",
+          "sha256": "28add71fafca8c2fb1819a7cf9f4224720727461640bd9d52ca466723168548e",
+          "sha1": "516f88d25e40602cf42e86c7efbbe06e1010ec35",
+          "md5": "bde65155b63bbc283e74ba43eac9f1b8"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "better-parse-jvm-0.4.4-wasmjs1.jar",
+          "url": "better-parse-jvm-0.4.4-wasmjs1.jar",
+          "size": 200933,
+          "sha512": "5db791f36fe3c128f96df0720a7375c64c3e6912c95c1637f821edd2e45ede260c5a110c0a0a54142396368fb6a3cd6a77a8dbfd07e55ec833da7b2bcf354ac2",
+          "sha256": "28add71fafca8c2fb1819a7cf9f4224720727461640bd9d52ca466723168548e",
+          "sha1": "516f88d25e40602cf42e86c7efbbe06e1010ec35",
+          "md5": "bde65155b63bbc283e74ba43eac9f1b8"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "better-parse-jvm-0.4.4-wasmjs1-sources.jar",
+          "url": "better-parse-jvm-0.4.4-wasmjs1-sources.jar",
+          "size": 24790,
+          "sha512": "e6e1bfa8497ec0a1aff767ee6b7e62a9fa2a20d5950dfdebc0310fe265ff256cd8248fcfb17c1c85b0c4c28ff128ac04398118c42671048e7ce8e1b6c9b89c8b",
+          "sha256": "2d40390e16f501ba359236e55015efb3ee641d3b00d584452fdead3b063e671b",
+          "sha1": "2cc513d393bd1fcf59c53ba53163dee268cc4170",
+          "md5": "706db476aa74b95c926e95c47324dd38"
+        }
+      ]
+    }
+  ]
+}
